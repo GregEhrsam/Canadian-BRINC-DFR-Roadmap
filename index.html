@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Research: Canadian DFR Market Entry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+        .section-card { background: white; border-radius: 0.75rem; border: 1px solid #e2e8f0; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; border: 1px solid transparent; }
+        .badge-blue { background-color: #eff6ff; color: #1e40af; border-color: #bfdbfe; }
+        .badge-orange { background-color: #fff7ed; color: #9a3412; border-color: #fed7aa; }
+        .badge-teal { background-color: #f0fdfa; color: #0f766e; border-color: #99f6e4; }
+        .timeline-container { border-left: 2px solid #e2e8f0; padding-left: 1.5rem; margin-left: 0.5rem; }
+        .timeline-item { position: relative; margin-bottom: 2rem; }
+        .timeline-dot { position: absolute; left: -2.1rem; top: 0.25rem; width: 1rem; height: 1rem; border-radius: 50%; background: #3b82f6; border: 3px solid white; }
+    </style>
+</head>
+<body class="p-6 md:p-12 lg:p-20 max-w-5xl mx-auto">
+
+    <!-- 
+    NARRATIVE PLAN:
+    1. Executive Summary: Framing the partnership as the dominant entry for Canadian Public Safety.
+    2. Compliance Roadmap: Technical breakdown of CAR 922, ISED, and Protected B.
+    3. Outcomes Support: Softened support section focusing on deployment stability.
+    4. 14-Month Timeline: Chronological path to Fall/Winter 2026 GA.
+    
+    CONFIRMATION: No SVG or Mermaid JS used.
+    COLOR PALETTE: "Energetic & Playful" (Navy, Blue, Orange, Teal).
+    -->
+
+    <header class="mb-12 border-b border-slate-200 pb-8">
+        <div class="flex justify-between items-start">
+            <div>
+                <h1 class="text-4xl font-black tracking-tight text-slate-900 uppercase">Strategic Research Document</h1>
+                <p class="text-blue-600 font-bold tracking-widest text-sm mt-2 uppercase">Subject: Motorola-Brinc Canadian DFR Integration</p>
+            </div>
+            <div class="text-right">
+                <span class="badge badge-orange mb-2">Internal Use Only</span>
+                <p class="text-xs text-slate-500 font-medium">Updated: 18 JUN 2026 - GJE</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: EXECUTIVE SUMMARY -->
+    <section class="section-card">
+        <h2 class="text-2xl font-bold text-slate-800 mb-6 flex items-center">
+            <span class="w-8 h-1 bg-blue-600 mr-3"></span> 1. Executive Summary & Strategic Rationale
+        </h2>
+        <div class="space-y-4 text-slate-600 leading-relaxed">
+            <p>
+                The Canadian Public Safety market is currently at an inflection point regarding Drone as a First Responder (DFR) adoption. Key agencies—including the <strong>RCMP, OPP, and Peel Regional Police</strong>—are transitioning from "proof of concept" to "permanent infrastructure." The partnership between Motorola Solutions and Brinc is uniquely positioned to dominate this $150M+ total addressable market by offering the only end-to-end mission-critical hardware ecosystem integrated into the Motorola <strong>Aware</strong> platform.
+            </p>
+            <p>
+                To protect Motorola’s investment and secure early-adopter contracts, we must establish a definitive **Fall/Winter 2026** General Availability (GA) window. This timeline is dictated by the mandatory 14-month certification cycle for Canadian-specific hardware modifications. Failure to align manufacturing and regulatory milestones now will result in a lost market window to competitors who are currently pursuing Transport Canada CAR 922 declarations.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 2: REGULATORY FRAMEWORK -->
+    <section class="section-card">
+        <h2 class="text-2xl font-bold text-slate-800 mb-6 flex items-center">
+            <span class="w-8 h-1 bg-teal-500 mr-3"></span> 2. Canadian Compliance Roadmap (GA Gateways)
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-4">
+                <div>
+                    <h3 class="font-extrabold text-xs uppercase text-slate-500 mb-2">Transport Canada (CAR 922)</h3>
+                    <p class="text-sm text-slate-700"><strong>The Requirement:</strong> Manufacturer Safety Declaration for flight in controlled airspace and over people.</p>
+                    <p class="text-xs text-slate-500 mt-1 italic">Impact: Mandatory for DFR in urban corridors like Peel Region. GA cannot occur without L1C declaration.</p>
+                </div>
+                <div>
+                    <h3 class="font-extrabold text-xs uppercase text-slate-500 mb-2 text-blue-600">ISED Certified</h3>
+                    <p class="text-sm text-slate-700"><strong>The Requirement:</strong> Hardware must meet Canadian-specific RF spectrum limits for C2 links and video downlinks.</p>
+                    <p class="text-xs text-slate-500 mt-1 italic">Impact: Avoids interference with public safety radio networks; prevents CBSA seizure at the border.</p>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="font-extrabold text-xs uppercase text-slate-500 mb-2 text-teal-600">Protected B Cloud</h3>
+                    <p class="text-sm text-slate-700"><strong>The Requirement:</strong> Absolute data sovereignty. Evidence and telemetry must reside in Canadian-hosted data centers.</p>
+                    <p class="text-xs text-slate-500 mt-1 italic">Impact: Non-negotiable for RCMP security protocols. Impacts the entire Brinc backend architecture.</p>
+                </div>
+                <div>
+                    <h3 class="font-extrabold text-xs uppercase text-slate-500 mb-2 text-orange-600">CSA Compliant</h3>
+                    <p class="text-sm text-slate-700"><strong>The Requirement:</strong> Canadian Standards Association safety validation for charging stations and electrical components.</p>
+                    <p class="text-xs text-slate-500 mt-1 italic">Impact: Essential for permanent DFR dock installations at municipal fire/police stations.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-8 flex flex-wrap gap-2">
+            <span class="badge badge-blue">ISED CERTIFIED</span>
+            <span class="badge badge-teal">PROTECTED B CLOUD</span>
+            <span class="badge badge-orange">CSA COMPLIANT</span>
+            <span class="badge badge-blue">CAR 922 COMPLIANT</span>
+        </div>
+    </section>
+
+    <!-- SECTION 3: STRATEGIC SUPPORT COMMITMENT -->
+    <section class="section-card">
+        <h2 class="text-2xl font-bold text-slate-800 mb-6 flex items-center">
+            <span class="w-8 h-1 bg-orange-500 mr-3"></span> 3. Strategic Support & Outcomes
+        </h2>
+        <div class="space-y-6">
+            <p class="text-slate-600 leading-relaxed">
+                To scale effectively, Brinc must shift from a reactionary support model to a proactive **Outcome-Based Deployment Strategy**. Rather than focusing solely on personnel counts, the commitment must guarantee the following deliverables for Motorola's high-value Canadian clients:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 bg-slate-50 rounded-lg border border-slate-100">
+                    <h4 class="font-bold text-sm text-slate-900 mb-1 uppercase">Deployment Stability</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Expert technical oversight for Motorola Aware sync, ensuring real-time drone telemetry is visible to dispatchers without latency or signal drop-off.</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg border border-slate-100">
+                    <h4 class="font-bold text-sm text-slate-900 mb-1 uppercase">SFOC Continuity</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Dedicated support for managing Transport Canada Special Flight Operations Certificates (SFOC) required for unique agency deployments until full L1C standardization is reached.</p>
+                </div>
+            </div>
+            <p class="text-xs font-bold text-blue-600 italic">Target: 99.9% availability for DFR hardware uptime during the initial 12-month pilot phase.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 4: 14-MONTH TIMELINE -->
+    <section class="section-card bg-slate-900 text-white">
+        <h2 class="text-2xl font-bold mb-8 uppercase tracking-tighter">Strategic 14-Month GTM Timeline</h2>
+        
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <h4 class="font-bold text-blue-400 text-sm uppercase">Phase I: Engineering Validation (Months 1-4)</h4>
+                <p class="text-xs text-slate-400 mt-1">Finalizing ISED-compliant radio modules and Canadian cloud migration (Protected B). Initial Transport Canada documentation submission.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot bg-teal-400"></div>
+                <h4 class="font-bold text-teal-400 text-sm uppercase">Phase II: Regulatory Clearinghouse (Months 5-8)</h4>
+                <p class="text-xs text-slate-400 mt-1">ISED Equipment ID issuance and CSA electrical safety certification. Launch of "Alpha" pilot sandboxes with OPP and Peel for telemetry testing.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot bg-orange-400"></div>
+                <h4 class="font-bold text-orange-400 text-sm uppercase">Phase III: Commercial Activation (Months 9-11)</h4>
+                <p class="text-xs text-slate-400 mt-1">Acceptance of binding Purchase Orders (POs). Final CAR 922 safety declaration published by Transport Canada. CBSA importation licenses secured.</p>
+            </div>
+            
+            <div class="timeline-item mb-0">
+                <div class="timeline-dot bg-white"></div>
+                <h4 class="font-bold text-white text-sm uppercase underline underline-offset-4">Phase IV: General Availability (Months 12-14)</h4>
+                <p class="text-xs text-slate-300 mt-1 font-bold italic">TARGET: FALL / WINTER 2026</p>
+                <p class="text-xs text-slate-400 mt-1">Full-scale shipping to RCMP, OPP, and Peel. Live DFR operations commence across major municipal corridors.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center mt-12 pb-12">
+        <p class="text-[10px] font-black uppercase text-slate-400 tracking-widest">Motorola Solutions Canada • Confidential Strategic Assessment</p>
+    </footer>
+
+</body>
+</html>
